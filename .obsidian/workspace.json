@@ -1,0 +1,208 @@
+{
+  "main": {
+    "id": "75cf98e4cfc7dad2",
+    "type": "split",
+    "children": [
+      {
+        "id": "9fdabbb6de596293",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e5e147c13e9176cb",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "第一章  绪论/1.2 化学键/1.2.4  价键理论.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "1.2.4  价键理论"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "326ad72e8891fc9c",
+    "type": "split",
+    "children": [
+      {
+        "id": "b6b0f77d62bac1bc",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "32bcf6dc73838bec",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "5d76d5b67b1931e8",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "618d7bdeecf95f16",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "3022da3a4c924fda",
+    "type": "split",
+    "children": [
+      {
+        "id": "4f6f350006d6e27a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "78e0b114bc836736",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "第一章  绪论/1.2 化学键/1.2.1  原子轨道.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "1.2.1  原子轨道 的反向链接列表"
+            }
+          },
+          {
+            "id": "f3a049807028a882",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "所需掌握的知识点.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "所需掌握的知识点 的出链列表"
+            }
+          },
+          {
+            "id": "cc03ea4e890baf49",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "4f66ee6dfae0388f",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "b3bb4cbf78da194c",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "所需掌握的知识点.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "所需掌握的知识点 的大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "active": "e5e147c13e9176cb",
+  "lastOpenFiles": [
+    "Pasted image 20260506083809.png",
+    "第一章  绪论/1.2 化学键/1.2.4  价键理论.md",
+    "Pasted image 20260507015547.png",
+    "Pasted image 20260507014124.png",
+    "第一章  绪论/1.2 化学键/1.2.1  原子轨道.md",
+    "第一章  绪论/1.2 化学键/1.2.2  原子的电子构型.md",
+    "Pasted image 20260507014045.png",
+    "第一章  绪论/1.2 化学键/1.2.3  典型的化学键.md",
+    "Pasted image 20260506092413.png",
+    "Pasted image 20260506081052.png",
+    "第一章  绪论/1.1. 结构概念和结构理论/1.1.2  Butlerov化学结构理论.md",
+    "第一章  绪论/1.1. 结构概念和结构理论/1.1.1  Kekule及Couper的两个重要基本规则.md",
+    "第一章  绪论/1.2 化学键",
+    "第一章  绪论/未命名.md",
+    "第一章  绪论/所需掌握的知识点.md",
+    "第一章  绪论/未命名/未命名.base",
+    "第一章  绪论/1.1. 结构概念和结构理论",
+    "未命名.md",
+    "第一章  绪论"
+  ]
+}
